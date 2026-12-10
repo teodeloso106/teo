@@ -1,0 +1,8 @@
+Python/JS/HTML/CSS/ReactJS/NextJS/NodeJS /Java/C/C++/VB
+SQL(DDL/DQL/DML)/(R)DBMS(MySQL, PostgreSQL, Oracle, MSSQLServer, MSAccess)
+VSCode/Notepad++/NetBeans /CrystalReports/MSVB
+Git/GitHub/SVN/InstallShield /SetupFactory(LuaScripting)
+Prompt Engineering
+VirtualBox/VMWare/MSWSL
+Microsoft Windows/Batchscript
+Linux/Bashscript (Ubuntu/SUSE/OpenSUSE/CentOS/Fedora)
